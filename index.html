@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio website for a computer science student.">
+  <title>Aminul | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">A<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WORLD! 👋</p>
+        <h1>I'm <span>Aminul</span>.<br>Learning to build things for the web.</h1>
+        <p class="intro">A computer science student exploring programming, problem-solving, and creative technology. This is my little corner of the internet.</p>
+        <a class="primary-button" href="#projects">Explore my work <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="code-card">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <p><span class="pink">const</span> future = {</p>
+          <p class="indent">learn: <span class="green">"everyday"</span>,</p>
+          <p class="indent">build: <span class="green">"something cool"</span>,</p>
+          <p class="indent">giveUp: <span class="orange">false</span></p>
+          <p>};</p>
+          <p class="comment">// one step at a time 🚀</p>
+        </div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">01 / ABOUT ME</p>
+      <h2>Curious mind. <span>Builder's mindset.</span></h2>
+      <p class="section-text">I'm currently developing my skills in programming and software development. I enjoy turning ideas into practical projects, learning how things work, and improving with every line of code.</p>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">02 / MY TOOLKIT</p>
+      <h2>Things I'm learning</h2>
+      <div class="skill-list">
+        <span> C </span><span>C++</span><span>Java</span><span>Python</span><span>HTML</span><span>CSS</span><span>Problem Solving</span><span>Git & GitHub</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">03 / SELECTED WORK</p>
+      <h2>Projects & experiments</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon">⌘</div>
+          <h3>Student Portfolio</h3>
+          <p>A responsive personal website built with HTML, CSS, and a little JavaScript.</p>
+          <span class="tag">HTML · CSS · JS</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">▤</div>
+          <h3>Coming Soon</h3>
+          <p>My next project will be added here. Follow my GitHub journey to see what I build.</p>
+          <span class="tag">In progress</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">04 / GET IN TOUCH</p>
+      <h2>Have an idea? <span>Let's connect.</span></h2>
+      <p class="section-text">I'm always open to learning, collaborating, and meeting fellow developers.</p>
+      <a class="primary-button" href="https://github.com/" target="_blank" rel="noreferrer">Find me on GitHub ↗</a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Aminul</span><span>Built with curiosity & coffee ☕</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
